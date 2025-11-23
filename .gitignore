@@ -1,0 +1,38 @@
+# Server
+server/node_modules/
+server/.env
+server/.env.local
+server/dist/
+server/build/
+
+# Client
+client/node_modules/
+client/build/
+client/.env.local
+client/.env.development.local
+client/.env.test.local
+client/.env.production.local
+client/npm-debug.log*
+client/yarn-debug.log*
+client/yarn-error.log*
+
+# General
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.env.*.local
+
+# Logs
+logs/
+*.log
+
+# IDE
+.vscode
+.idea
+*.iml
+
+# OS
+Thumbs.db
